@@ -7,28 +7,27 @@
   </head>
   <body>
     <header>
-    <p>Ba lô Mây Trắng</p>
-    <nav>
-    <ul>
-      <li><a href="#san-pham" id="san-pham">Sản phẩm</a></li>
-      <li><a href="#dat-mua" id="dat-mua">Đặt mua</a></li>
-      <li><a href="#luu-y" id="luu-y">Lưu ý giao hàng</a></li>
-    </ul>
-    </nav>
-    <h1>Cổng đăng ký và đặt hàng trực tuyến</h1>
+      <p>Ba Lô Mây Trắng</p>
+        <nav>
+          <ul>
+            <li><a href="#san-pham">Sản phẩm</a></li>
+            <li><a href="#dat-mua">Đặt mua</a></li>
+            <li><a href="#luu-y">Lưu ý giao hàng</a></li>
+          </ul>
+        </nav>
     </header>
     <main>
+    <h1>Cổng đăng ký và đặt hàng trực tuyến</h1>
     <p>Tạo tài khoản và đặt ba lô trong mỗi lần gửi. Cửa hàng gọi điện xác nhận đơn trong một ngày làm việc.</p>
-    <section id="sanpham">
+    <section id="san-pham">
       <h2>Sản phẩm</h2>
-      <article>
-        <h3>Ba lô Mây 20</h3>
-          <p>Ba lô vải dung tích 20 lít, chống nước nhẹ, có ngăn riêng cho máy tính xách tay 15,6 inch.</p>
-          <p>Giá bán: 320.000 đồng.</p>
-      </article>
+        <article>
+          <h3>Ba lô Mây 20</h3>
+            <p>Ba lô vải dung tích 20 lít, chống nước nhẹ, có ngăn riêng cho máy tính xách tay 15,6 inch.</p>
+            <p>Giá bán: 320.000 đồng.</p>
+        </article>
     </section>
-    </main>
-    <section>
+    <section id="dat-mua">
       <h2>Đăng ký và đặt mua</h2>
       <p>Điền thông tin tài khoản và đơn hàng, rồi bấm Đặt mua.</p>
       <form action="/dat-mua" method="post">
@@ -38,7 +37,7 @@
         </p>
         <p>
           <label for="taikhoan-email">Email</label>
-          <input type="email" name="email" id="taikhoan-email" placeholder="Email" required>
+          <input type="email" name="email" id="email" placeholder="Email" required>
         </p>
         <p>
           <label for="mat-khau">Mật khẩu</label>
@@ -57,15 +56,14 @@
           <input type="date" name="ngay_nhan" id="ngay-nhan" required>
         </p>
         <p>
-          <label for="phuong-thuc">Phương thức thanh toán:</label>
-          <input type="text" name="phuong_thuc" id="phuong-thuc">
+          <p>Phương thức thanh toán:</p>
           <input type="radio" name="thanh_toan" id="tien-mat" value="tien_mat" required>
           <label for="tien-mat">Trả tiền mặt khi nhận hàng</label>
           <input type="radio" name="thanh_toan" id="chuyen-khoan" value="chuyen_khoan" required>
           <label for="chuyen-khoan">Chuyển khoản trước khi giao</label>
         </p>
         <p>
-          <label for="tra-tien">Dịch vụ kèm theo:</label>
+          <p>Dịch vụ kèm theo:</p>
           <input type="text" name="tra_tien" id="tra-tien">
           <input type="checkbox" name="dich_vu" id="theu-ten" value="theu_ten">
           <label for="theu-ten">Thêu tên lên ba lô (thêm 30.000 đồng)</label>
@@ -93,7 +91,8 @@
         <button type="reset">Nhập lại</button>
       </form>
     </section>
-    <aside id="luuy">
+    </main>
+    <aside id="luu-y">
       <h2>Lưu ý giao hàng</h2>
         <ul>
           <li>Giao trong giờ hành chính, từ thứ Hai đến thứ Bảy.</li>
